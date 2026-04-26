@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Building body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,54 L92,54 L92,90 Q92,92 90,92 L18,92 Q16,92 16,90 Z" />
+
+    <!-- Roof triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,16 L14,54 L94,54 Z" />
+
+    <!-- Door -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M44,70 L44,92 L64,92 L64,70 Q64,68 62,68 L46,68 Q44,68 44,70 Z" />
+
+    <!-- Door knob -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M60,81 C60,82.5 58.7,83.5 57.3,83.5 C55.8,83.5 54.5,82.5 54.5,81 C54.5,79.5 55.8,78.5 57.3,78.5 C58.7,78.5 60,79.5 60,81 Z" />
+
+    <!-- Left window -->
+    <path android:fillColor="#BAE6FD"
+        android:pathData="M22,62 L36,62 L36,74 Q36,76 34,76 L24,76 Q22,76 22,74 Z"/>
+
+    <!-- Right window -->
+    <path android:fillColor="#BAE6FD"
+        android:pathData="M72,62 L86,62 L86,74 Q86,76 84,76 L74,76 Q72,76 72,74 Z"/>
+
+    <!-- Flag pole -->
+    <path android:fillColor="#FCD34D"
+        android:pathData="M52,8 L56,8 L56,20 L52,20 Z"/>
+
+    <!-- Flag -->
+    <path android:fillColor="#F59E0B"
+        android:pathData="M56,8 L56,18 L68,13 Z"/>
+
+</vector>

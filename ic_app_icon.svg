@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="108" height="108">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5"/>
+      <stop offset="100%" style="stop-color:#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background rounded rect -->
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  
+  <!-- Shine overlay -->
+  <rect width="108" height="54" rx="24" fill="url(#shine)"/>
+  
+  <!-- School building -->
+  <!-- Main building body -->
+  <rect x="22" y="52" width="64" height="38" rx="3" fill="#FFFFFF" opacity="0.95"/>
+  
+  <!-- Roof / Triangle -->
+  <polygon points="54,18 18,52 90,52" fill="#FFFFFF" opacity="0.95"/>
+  
+  <!-- Roof highlight -->
+  <polygon points="54,22 21,52 87,52" fill="#6366F1" opacity="0.3"/>
+  
+  <!-- Flag pole -->
+  <rect x="52" y="12" width="4" height="12" rx="1" fill="#FCD34D"/>
+  <!-- Flag -->
+  <polygon points="56,12 56,20 64,16" fill="#F59E0B"/>
+  
+  <!-- Door -->
+  <rect x="45" y="68" width="18" height="22" rx="2" fill="#6366F1"/>
+  <circle cx="60" cy="79" r="1.5" fill="#FCD34D"/>
+  
+  <!-- Windows left -->
+  <rect x="27" y="60" width="12" height="10" rx="2" fill="#BAE6FD"/>
+  <line x1="33" y1="60" x2="33" y2="70" stroke="#7DD3FC" stroke-width="1"/>
+  <line x1="27" y1="65" x2="39" y2="65" stroke="#7DD3FC" stroke-width="1"/>
+  
+  <!-- Windows right -->
+  <rect x="69" y="60" width="12" height="10" rx="2" fill="#BAE6FD"/>
+  <line x1="75" y1="60" x2="75" y2="70" stroke="#7DD3FC" stroke-width="1"/>
+  <line x1="69" y1="65" x2="81" y2="65" stroke="#7DD3FC" stroke-width="1"/>
+  
+  <!-- Stars decorative -->
+  <circle cx="90" cy="20" r="2" fill="#FCD34D" opacity="0.7"/>
+  <circle cx="18" cy="28" r="1.5" fill="#FCD34D" opacity="0.5"/>
+  <circle cx="96" cy="36" r="1" fill="#FCD34D" opacity="0.4"/>
+</svg>

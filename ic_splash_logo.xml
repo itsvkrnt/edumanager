@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Outer circle background -->
+    <path
+        android:fillColor="#4F46E5"
+        android:pathData="M60,0 C93.137,0 120,26.863 120,60 C120,93.137 93.137,120 60,120 C26.863,120 0,93.137 0,60 C0,26.863 26.863,0 60,0 Z" />
+
+    <!-- Inner glow ring -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M60,8 C88.719,8 112,31.281 112,60 C112,88.719 88.719,112 60,112 C31.281,112 8,88.719 8,60 C8,31.281 31.281,8 60,8 Z" />
+
+    <!-- Building body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,62 L92,62 L92,98 Q92,100 90,100 L30,100 Q28,100 28,98 Z" />
+
+    <!-- Roof triangle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,24 L20,62 L100,62 Z" />
+
+    <!-- Door -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M50,78 L50,100 L70,100 L70,78 Q70,76 68,76 L52,76 Q50,76 50,78 Z" />
+
+    <!-- Door knob -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M67,88 C67,89.657 65.657,91 64,91 C62.343,91 61,89.657 61,88 C61,86.343 62.343,85 64,85 C65.657,85 67,86.343 67,88 Z" />
+
+    <!-- Left window -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M32,68 L44,68 L44,80 Q44,82 42,82 L34,82 Q32,82 32,80 Z" />
+
+    <!-- Right window -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M76,68 L88,68 L88,80 Q88,82 86,82 L78,82 Q76,82 76,80 Z" />
+
+    <!-- Flag pole -->
+    <path
+        android:fillColor="#FCD34D"
+        android:pathData="M58,14 L62,14 L62,28 L58,28 Z" />
+
+    <!-- Flag -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M62,14 L62,24 L74,19 Z" />
+
+</vector>
